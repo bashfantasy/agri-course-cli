@@ -1,0 +1,16 @@
+.spectra/
+openspec/.vector-search.db*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+
+# 環境變數（包含敏感資訊）
+.env
+
+# 資料庫
+data/
